@@ -1,0 +1,59 @@
+{
+	"name": "n8n-nodes-emailscraper-pro",
+	"version": "0.2.1",
+	"description": "Powerful n8n email scraper node by Blankarray. Supports deep crawling and native HTTP fast-fetching.",
+	"license": "MIT",
+	"homepage": "https://www.blankarray.com/",
+	"keywords": [
+		"email scraper",
+		"email extractor",
+		"find email",
+		"emails",
+		"email",
+		"blankarray",
+		"lead generation",
+		"crawler",
+		"scraper",
+		"n8n node"
+	],
+	"author": {
+		"name": "iamvaar",
+		"email": "vaar@blankarray.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": ""
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [],
+		"nodes": [
+			"dist/nodes/EmailScraper/EmailScraper.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"@types/node": "^18.0.0",
+		"eslint": "9.39.4",
+		"n8n-core": "^2.16.1",
+		"n8n-workflow": "^2.16.0",
+		"prettier": "3.8.3",
+		"release-it": "20.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
